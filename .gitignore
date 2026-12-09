@@ -1,0 +1,43 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# environment secrets — never commit local env files
+.env*
+!.env.example
+
+# Next.js / Vercel
+/.next/
+/out/
+/build
+/.vercel
+
+# tests and reports
+/coverage
+/playwright-report/
+/test-results/
+/blob-report/
+/playwright/.auth/
+/tests/.auth/
+
+# local credentials
+/service.json
+/service*.json
+/client_secret*.json
+/google-credentials*.json
+*.pem
+
+# misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
